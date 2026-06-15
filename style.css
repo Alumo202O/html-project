@@ -4,3 +4,31 @@ body{
     background-image: 
     
 }
+#navlinks{
+    display: flex;
+    background-color: #000000;
+    padding: 8px;
+    justify-content: space-around;
+}
+#navlinks a:hover{
+    background-color: green;
+    color: white;
+    text-decoration: none;   
+    
+}
+#contentpage{
+    text-align: center;
+    margin-top: 25px; 
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border-style: solid;
+    border-width: 4px;
+    border-color: black;
+}
+#contentpage a{
+    justify-content: space-around;
+    text-decoration: none;
+    color: black;
+}
+   
+    
