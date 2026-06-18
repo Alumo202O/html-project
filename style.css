@@ -6,29 +6,56 @@ body{
 }
 #navlinks{
     display: flex;
-    background-color: #000000;
+    background-color: white;
     padding: 8px;
     justify-content: space-around;
+    list-style: none;
+    a {
+    text-decoration: none !important;
+}
+    
 }
 #navlinks a:hover{
     background-color: green;
-    color: white;
-    text-decoration: none;   
+    color: white;   
     
 }
 #contentpage{
     text-align: center;
-    margin-top: 25px; 
+    margin-top: 5px; 
     margin-bottom: 25px;
     border-radius: 15px;
     border-style: solid;
-    border-width: 4px;
+    border-width: 6px;
     border-color: black;
 }
 #contentpage a{
     justify-content: space-around;
     text-decoration: none;
-    color: black;
+    color: black
+
+    }
+    .content-box {
+    background-color:palegoldenrod;
 }
+
+.content-box:hover {
+    background-color: lightblue;
+
+}
+    
+    .btn {
+    background-color: blue;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color:blueviolet;
+}
+
+
    
     
