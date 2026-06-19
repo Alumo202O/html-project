@@ -56,6 +56,14 @@ body{
     background-color:blueviolet;
 }
 
+    .about-box {
+    columns: 2;
+    padding: 25px;
+
+
+
+}
+
 
    
     
